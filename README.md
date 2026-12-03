@@ -71,9 +71,9 @@ ___
 
 ## Latest Habr Posts
 <!-- BLOG-POST-LIST:START -->
+- [В игровом движке Godot появилась нативная поддержка Apple Vision Pro](https://habr.com/ru/articles/1115304/?utm_campaign=1115304&utm_source=habrahabr&utm_medium=rss)
+- [Bambu Lab представила свой первый 3D‑сканер](https://habr.com/ru/articles/1115232/?utm_campaign=1115232&utm_source=habrahabr&utm_medium=rss)
 - [JetBrains запустила программу добровольного ухода для сотрудников](https://habr.com/ru/articles/1115174/?utm_campaign=1115174&utm_source=habrahabr&utm_medium=rss)
 - [Raspberry Pi переходит на ежедневные обновления сборок своей операционной системы](https://habr.com/ru/articles/1114866/?utm_campaign=1114866&utm_source=habrahabr&utm_medium=rss)
 - [Разработчик портировал старые версии iOS на iPod nano с 64 МБ оперативной памяти](https://habr.com/ru/articles/1114838/?utm_campaign=1114838&utm_source=habrahabr&utm_medium=rss)
-- [Разработчик представил LED‑значок для борьбы с дипфейками](https://habr.com/ru/articles/1114818/?utm_campaign=1114818&utm_source=habrahabr&utm_medium=rss)
-- [Обновление Google Authenticator лишило пользователей iOS 27 получать коды двухфакторной аутентификации](https://habr.com/ru/articles/1114812/?utm_campaign=1114812&utm_source=habrahabr&utm_medium=rss)
 <!-- BLOG-POST-LIST:END -->
