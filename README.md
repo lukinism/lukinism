@@ -71,9 +71,9 @@ ___
 
 ## Latest Habr Posts
 <!-- BLOG-POST-LIST:START -->
+- [MiniForge представила A4 — настольный фрезерный станок с ЧПУ за 270 долларов](https://habr.com/ru/articles/1118118/?utm_campaign=1118118&utm_source=habrahabr&utm_medium=rss)
+- [Studio 3e8 представила Mesa 1 — 3D‑принтер для печати металлом с помощью спекания слоёв в печи](https://habr.com/ru/articles/1117754/?utm_campaign=1117754&utm_source=habrahabr&utm_medium=rss)
 - [Одноплатники серии Raspberry Pi 5 получили поддержку режима сна с сохранением состояния системы](https://habr.com/ru/articles/1117724/?utm_campaign=1117724&utm_source=habrahabr&utm_medium=rss)
 - [Исследователи представили модуль для Bambu Lab A1, который вплетает пряжу в 3D‑печатные изделия](https://habr.com/ru/articles/1117718/?utm_campaign=1117718&utm_source=habrahabr&utm_medium=rss)
 - [Analogue вернула в продажу адаптер для подключения ретроконсолей к ЭЛТ‑телевизорам](https://habr.com/ru/articles/1117652/?utm_campaign=1117652&utm_source=habrahabr&utm_medium=rss)
-- [Для Death Stranding Director’s Cut вышел мод с онлайн‑кооперативом на двоих](https://habr.com/ru/articles/1117644/?utm_campaign=1117644&utm_source=habrahabr&utm_medium=rss)
-- [В Китае представили гибрид робособаки и квадрокоптера для работы в труднодоступных регионах](https://habr.com/ru/articles/1117266/?utm_campaign=1117266&utm_source=habrahabr&utm_medium=rss)
 <!-- BLOG-POST-LIST:END -->
