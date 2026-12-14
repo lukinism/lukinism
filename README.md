@@ -71,9 +71,9 @@ ___
 
 ## Latest Habr Posts
 <!-- BLOG-POST-LIST:START -->
-- [Epic Games выпустила Unreal Engine 5.9 с AI‑агентами в редакторе и разрешила публиковать форки](https://habr.com/ru/articles/1119380/?utm_campaign=1119380&utm_source=habrahabr&utm_medium=rss)
-- [Samsung представила внешний SSD с магнитным креплением для смартфонов](https://habr.com/ru/articles/1118976/?utm_campaign=1118976&utm_source=habrahabr&utm_medium=rss)
-- [Инженер собрал 3D‑принтер, который наносит токопроводящие дорожки на печатные детали: результат пока неидеальный](https://habr.com/ru/articles/1118934/?utm_campaign=1118934&utm_source=habrahabr&utm_medium=rss)
-- [Моддер вывел iOS 27, запущенную в виртуальной среде, на экран смартфона в GTA 6](https://habr.com/ru/articles/1118716/?utm_campaign=1118716&utm_source=habrahabr&utm_medium=rss)
-- [На Raspberry Pi 5 запустили macOS 27 с графическим ускорением](https://habr.com/ru/articles/1118706/?utm_campaign=1118706&utm_source=habrahabr&utm_medium=rss)
+- [Дизайнер представил ComputerKIT Lite — набор для сборки «моноблока» из старого ноутбука и монитора](https://habr.com/ru/articles/1119730/?utm_campaign=1119730&utm_source=habrahabr&utm_medium=rss)
+- [Nakabayashi представила карманную мышь весом около 30 граммов](https://habr.com/ru/articles/1119680/?utm_campaign=1119680&utm_source=habrahabr&utm_medium=rss)
+- [Исследователи представили метод печати объёмных объектов из плоских деталей](https://habr.com/ru/articles/1119670/?utm_campaign=1119670&utm_source=habrahabr&utm_medium=rss)
+- [Luxonis представила камеру машинного зрения OAK-4 Lite с Linux и встроенными нейросетями](https://habr.com/ru/articles/1119658/?utm_campaign=1119658&utm_source=habrahabr&utm_medium=rss)
+- [В Японии предложили печатать опоры железнодорожных платформ на 3D‑принтере](https://habr.com/ru/articles/1119652/?utm_campaign=1119652&utm_source=habrahabr&utm_medium=rss)
 <!-- BLOG-POST-LIST:END -->
