@@ -71,9 +71,9 @@ ___
 
 ## Latest Habr Posts
 <!-- BLOG-POST-LIST:START -->
+- [CommaAI выпустила открытую систему автопилота openpilot 1.0 с единой нейросетью для выбора траектории и скорости](https://habr.com/ru/articles/1120618/?utm_campaign=1120618&utm_source=habrahabr&utm_medium=rss)
+- [На Android‑планшете OnePlus Pad 2 Pro запустили macOS 27 без виртуальной машины](https://habr.com/ru/articles/1120526/?utm_campaign=1120526&utm_source=habrahabr&utm_medium=rss)
 - [Google разрабатывает apksim для запуска Android‑приложений на Mac и Linux без виртуальной машины](https://habr.com/ru/articles/1120036/?utm_campaign=1120036&utm_source=habrahabr&utm_medium=rss)
 - [Raspberry Pi Imager 2.1 больше не требует запускать интерфейс с правами администратора](https://habr.com/ru/articles/1120012/?utm_campaign=1120012&utm_source=habrahabr&utm_medium=rss)
 - [Дизайнер представил ComputerKIT Lite — набор для сборки «моноблока» из старого ноутбука и монитора](https://habr.com/ru/articles/1119730/?utm_campaign=1119730&utm_source=habrahabr&utm_medium=rss)
-- [Nakabayashi представила карманную мышь весом около 30 граммов](https://habr.com/ru/articles/1119680/?utm_campaign=1119680&utm_source=habrahabr&utm_medium=rss)
-- [Исследователи представили метод печати объёмных объектов из плоских деталей](https://habr.com/ru/articles/1119670/?utm_campaign=1119670&utm_source=habrahabr&utm_medium=rss)
 <!-- BLOG-POST-LIST:END -->
