@@ -71,9 +71,9 @@ ___
 
 ## Latest Habr Posts
 <!-- BLOG-POST-LIST:START -->
+- [Вышла PureDarwin 2026.12 — первый за восемь лет релиз открытой ОС на базе Darwin](https://habr.com/ru/articles/1120630/?utm_campaign=1120630&utm_source=habrahabr&utm_medium=rss)
+- [Rode выпустила свои первые беспроводные наушники NTH-50 Wireless](https://habr.com/ru/articles/1120622/?utm_campaign=1120622&utm_source=habrahabr&utm_medium=rss)
+- [Sandflow выпустила семейство локальных моделей Dust для генерации 3D‑объектов кодом](https://habr.com/ru/articles/1120620/?utm_campaign=1120620&utm_source=habrahabr&utm_medium=rss)
 - [CommaAI выпустила открытую систему автопилота openpilot 1.0 с единой нейросетью для выбора траектории и скорости](https://habr.com/ru/articles/1120618/?utm_campaign=1120618&utm_source=habrahabr&utm_medium=rss)
 - [На Android‑планшете OnePlus Pad 2 Pro запустили macOS 27 без виртуальной машины](https://habr.com/ru/articles/1120526/?utm_campaign=1120526&utm_source=habrahabr&utm_medium=rss)
-- [Google разрабатывает apksim для запуска Android‑приложений на Mac и Linux без виртуальной машины](https://habr.com/ru/articles/1120036/?utm_campaign=1120036&utm_source=habrahabr&utm_medium=rss)
-- [Raspberry Pi Imager 2.1 больше не требует запускать интерфейс с правами администратора](https://habr.com/ru/articles/1120012/?utm_campaign=1120012&utm_source=habrahabr&utm_medium=rss)
-- [Дизайнер представил ComputerKIT Lite — набор для сборки «моноблока» из старого ноутбука и монитора](https://habr.com/ru/articles/1119730/?utm_campaign=1119730&utm_source=habrahabr&utm_medium=rss)
 <!-- BLOG-POST-LIST:END -->
