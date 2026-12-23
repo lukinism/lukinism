@@ -71,9 +71,9 @@ ___
 
 ## Latest Habr Posts
 <!-- BLOG-POST-LIST:START -->
+- [«Яндекс» запустил «Лабораторию поиска» для тестирования экспериментальных функций «Поиска»](https://habr.com/ru/articles/1124036/?utm_campaign=1124036&utm_source=habrahabr&utm_medium=rss)
 - [Micro представила компактный электромобиль Microverdi, который превращается в пикап и багги](https://habr.com/ru/articles/1123954/?utm_campaign=1123954&utm_source=habrahabr&utm_medium=rss)
 - [Anthropic представила инструмент Claude 3D Builds для создания и редактирования 3D‑моделей в чате](https://habr.com/ru/articles/1123920/?utm_campaign=1123920&utm_source=habrahabr&utm_medium=rss)
 - [«Пусть баги достанутся всем»: Telegram для macOS готовят к переносу на другие ОС с помощью AI‑агентов](https://habr.com/ru/articles/1123900/?utm_campaign=1123900&utm_source=habrahabr&utm_medium=rss)
 - [Geely выходит на рынок роботакси в Арабских Эмиратах, Китае и Гонконге](https://habr.com/ru/articles/1123366/?utm_campaign=1123366&utm_source=habrahabr&utm_medium=rss)
-- [HeyPCB представила Aura Ring — проект умного кольца с открытыми исходниками](https://habr.com/ru/articles/1123358/?utm_campaign=1123358&utm_source=habrahabr&utm_medium=rss)
 <!-- BLOG-POST-LIST:END -->
